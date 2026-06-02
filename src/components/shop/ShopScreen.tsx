@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import TopModeSwitcher from './TopModeSwitcher';
 import ShopMasonryGrid from './ShopMasonryGrid';
 import { type ShopPost } from './types';
-import { shopImages, appIcons } from '../ImageList';
+import { shopImages } from '../ImageList';
 
 const ShopScreen: React.FC = () => {
   const [activeTab, setActiveTab] = useState<'categories' | 'reels' | 'discover' | 'shop'>('shop');
@@ -116,7 +116,7 @@ const ShopScreen: React.FC = () => {
   return (
     <div className="bg-white pb-20">
       <TopModeSwitcher activeTab={activeTab} onTabChange={(tab) => setActiveTab(tab as any)} />
-      
+
       <div className="mt-2">
         <ShopMasonryGrid
           posts={mockPosts}
